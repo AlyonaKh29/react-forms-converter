@@ -39,6 +39,9 @@ body {
     font-weight: 500;
     border-radius: 0 0 4px 4px;
     min-width: 200px;
+    box-sizing: border-box;
+    height: 48px;
+
 }
 
 .error {
